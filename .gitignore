@@ -1,0 +1,24 @@
+# 仅用于减少误提交，不限制网页上传和已跟踪文件。
+.DS_Store
+*.swp
+*.bak
+~$*
+.env
+.env.*
+/私稿/
+/原著/
+/原文/
+/正文/
+/草稿/
+/存稿/
+/未公开/
+/private/
+/drafts/
+/manuscript/
+*.txt
+*.epub
+*.mobi
+*.azw3
+*.docx
+*.pages
+*.zip
